@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+data/
+web/node_modules/
+web/dist/
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+*.log
